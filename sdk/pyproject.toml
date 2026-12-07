@@ -17,7 +17,7 @@ license-files = [
     "lib/qnn248/LICENSE.pdf",
     "lib/qnn248/NOTICE.txt",
 ]
-dependencies = ["pandora-runtime>=1.0.2,<2", "numpy>=1.22", "scipy>=1.8", "soundfile>=0.12"]
+dependencies = ["pandora-runtime>=1.2.0,<2", "numpy>=1.22", "scipy>=1.8", "soundfile>=0.12"]
 
 [project.urls]
 Repository = "https://github.com/APLUX-Pandora/speaker-diarization-community-1-demo"
